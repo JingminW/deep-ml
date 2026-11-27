@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T07:21:45.097Z",
+  "generated_at": "2026-11-27T04:02:58.921Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1144,6 +1144,19 @@
       "last_pushed_at": "2026-11-25T07:21:44.489Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:770": {
+      "kind": "problem",
+      "id": "770",
+      "title": "Checkpoint Averaging (Polyak Averaging)",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/770",
+      "path": "problems/0770-checkpoint-averaging-polyak-averaging",
+      "first_solved_at": "2026-11-27T04:02:58.353Z",
+      "last_pushed_at": "2026-11-27T04:02:58.353Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
