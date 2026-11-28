@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T04:07:09.028Z",
+  "generated_at": "2026-11-28T04:40:50.699Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1170,6 +1170,19 @@
       "last_pushed_at": "2026-11-27T04:07:08.467Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1039": {
+      "kind": "problem",
+      "id": "1039",
+      "title": "Implement Bias-less Cohere LayerNorm",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1039",
+      "path": "problems/1039-implement-bias-less-cohere-layernorm",
+      "first_solved_at": "2026-11-28T04:40:50.130Z",
+      "last_pushed_at": "2026-11-28T04:40:50.130Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
