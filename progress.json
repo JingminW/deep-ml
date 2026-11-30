@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:46:10.088Z",
+  "generated_at": "2026-11-30T22:42:16.344Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1209,6 +1209,19 @@
       "last_pushed_at": "2026-11-30T04:46:09.468Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:959": {
+      "kind": "problem",
+      "id": "959",
+      "title": "Multi-Head Attention with Combined QKV Weight Matrix",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/959",
+      "path": "problems/0959-multi-head-attention-with-combined-qkv-weight-matrix",
+      "first_solved_at": "2026-11-30T22:42:11.524Z",
+      "last_pushed_at": "2026-11-30T22:42:11.524Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
