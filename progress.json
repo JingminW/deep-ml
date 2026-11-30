@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:40:24.014Z",
+  "generated_at": "2026-11-30T04:46:10.088Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1196,6 +1196,19 @@
       "last_pushed_at": "2026-11-29T06:40:23.422Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:1003": {
+      "kind": "problem",
+      "id": "1003",
+      "title": "BatchNorm1d Forward with Bessel's Correction",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1003",
+      "path": "problems/1003-batchnorm1d-forward-with-bessel-s-correction",
+      "first_solved_at": "2026-11-30T04:46:09.468Z",
+      "last_pushed_at": "2026-11-30T04:46:09.468Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
