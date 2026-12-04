@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:31:46.548Z",
+  "generated_at": "2026-12-04T04:38:57.591Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1235,6 +1235,19 @@
       "last_pushed_at": "2026-12-04T04:31:45.867Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:590": {
+      "kind": "problem",
+      "id": "590",
+      "title": "Target Network Update for Stable Learning",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/590",
+      "path": "problems/0590-target-network-update-for-stable-learning",
+      "first_solved_at": "2026-12-04T04:38:56.749Z",
+      "last_pushed_at": "2026-12-04T04:38:56.749Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
