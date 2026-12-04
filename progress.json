@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:42:16.344Z",
+  "generated_at": "2026-12-04T04:31:46.548Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1222,6 +1222,19 @@
       "last_pushed_at": "2026-11-30T22:42:11.524Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:1046": {
+      "kind": "problem",
+      "id": "1046",
+      "title": "Zero-Initialized RMSNorm with (1+w) Scaling",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1046",
+      "path": "problems/1046-zero-initialized-rmsnorm-with-1-w-scaling",
+      "first_solved_at": "2026-12-04T04:31:45.867Z",
+      "last_pushed_at": "2026-12-04T04:31:45.867Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
