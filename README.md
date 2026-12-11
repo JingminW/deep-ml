@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**103** solved · 103 problems · 0 labs · 0 math · 0 intuition
+**104** solved · 104 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Accuracy Score](https://www.deep-ml.com/problems/36) | easy | 2026-11-01 | [solution](problems/0036-calculate-accuracy-score) |
 | [Calculate Mean Absolute Error (MAE)](https://www.deep-ml.com/problems/93) | easy | 2026-10-08 | [solution](problems/0093-calculate-mean-absolute-error-mae) |
 | [Calculate Root Mean Square Error (RMSE)](https://www.deep-ml.com/problems/71) | easy | 2026-11-11 | [solution](problems/0071-calculate-root-mean-square-error-rmse) |
+| [Calculate the Discounted Return for a Given Trajectory](https://www.deep-ml.com/problems/167) | easy | 2026-12-11 | [solution](problems/0167-calculate-the-discounted-return-for-a-given-trajectory) |
 | [Checkpoint Averaging (Polyak Averaging)](https://www.deep-ml.com/problems/770) | easy | 2026-11-27 | [solution](problems/0770-checkpoint-averaging-polyak-averaging) |
 | [Compute Discounted Return](https://www.deep-ml.com/problems/165) | easy | 2026-12-10 | [solution](problems/0165-compute-discounted-return) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-11-23 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
