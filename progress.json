@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:37:52.920Z",
+  "generated_at": "2026-12-14T23:50:52.482Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1391,6 +1391,19 @@
       "last_pushed_at": "2026-12-14T04:37:52.165Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:1531": {
+      "kind": "problem",
+      "id": "1531",
+      "title": "Encoder-Decoder Cross-Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1531",
+      "path": "problems/1531-encoder-decoder-cross-attention",
+      "first_solved_at": "2026-12-14T23:50:51.609Z",
+      "last_pushed_at": "2026-12-14T23:50:51.609Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
