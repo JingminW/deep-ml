@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:50:52.482Z",
+  "generated_at": "2026-12-16T07:00:21.032Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1404,6 +1404,19 @@
       "last_pushed_at": "2026-12-14T23:50:51.609Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:466": {
+      "kind": "problem",
+      "id": "466",
+      "title": "Optimal Policy Extraction from Q-Values",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/466",
+      "path": "problems/0466-optimal-policy-extraction-from-q-values",
+      "first_solved_at": "2026-12-16T07:00:20.373Z",
+      "last_pushed_at": "2026-12-16T07:00:20.373Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
