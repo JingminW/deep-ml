@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:00:21.032Z",
+  "generated_at": "2026-12-16T21:23:00.480Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1417,6 +1417,19 @@
       "last_pushed_at": "2026-12-16T07:00:20.373Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:1040": {
+      "kind": "problem",
+      "id": "1040",
+      "title": "Parallel Transformer Block Forward Pass",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1040",
+      "path": "problems/1040-parallel-transformer-block-forward-pass",
+      "first_solved_at": "2026-12-16T21:22:59.665Z",
+      "last_pushed_at": "2026-12-16T21:22:59.665Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }

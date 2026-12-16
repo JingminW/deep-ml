@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**109** solved · 109 problems · 0 labs · 0 math · 0 intuition
+**110** solved · 110 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -112,6 +112,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-11-30 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
 | [Noise Prediction Loss for Diffusion Training](https://www.deep-ml.com/problems/400) | medium | 2026-10-22 | [solution](problems/0400-noise-prediction-loss-for-diffusion-training) |
 | [Overlapping Max Pooling](https://www.deep-ml.com/problems/190) | medium | 2026-10-03 | [solution](problems/0190-overlapping-max-pooling) |
+| [Parallel Transformer Block Forward Pass](https://www.deep-ml.com/problems/1040) | medium | 2026-12-16 | [solution](problems/1040-parallel-transformer-block-forward-pass) |
 | [PPO Clipped Surrogate Loss with Clip Diagnostics](https://www.deep-ml.com/problems/485) | medium | 2026-10-12 | [solution](problems/0485-ppo-clipped-surrogate-loss-with-clip-diagnostics) |
 | [Pre-Norm vs Post-Norm Transformer Block](https://www.deep-ml.com/problems/408) | medium | 2026-10-16 | [solution](problems/0408-pre-norm-vs-post-norm-transformer-block) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-10-18 | [solution](problems/0407-qk-norm-query-key-normalization) |
