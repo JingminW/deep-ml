@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**110** solved · 110 problems · 0 labs · 0 math · 0 intuition
+**111** solved · 111 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Smooth L1 Loss with a Beta Parameter](https://www.deep-ml.com/problems/1372) | easy | 2026-12-05 | [solution](problems/1372-smooth-l1-loss-with-a-beta-parameter) |
 | [Target Network Update for Stable Learning](https://www.deep-ml.com/problems/590) | easy | 2026-12-04 | [solution](problems/0590-target-network-update-for-stable-learning) |
 | [Thanksgiving Feast Predictor: Softmax for Dish Selection](https://www.deep-ml.com/problems/216) | easy | 2026-10-04 | [solution](problems/0216-thanksgiving-feast-predictor-softmax-for-dish-selection) |
+| [Token Embedding Lookup Table](https://www.deep-ml.com/problems/945) | easy | 2026-12-18 | [solution](problems/0945-token-embedding-lookup-table) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-08 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Upper Confidence Bound (UCB) Action Selection](https://www.deep-ml.com/problems/162) | easy | 2026-10-12 | [solution](problems/0162-upper-confidence-bound-ucb-action-selection) |
 | [Zero-Initialized RMSNorm with (1+w) Scaling](https://www.deep-ml.com/problems/1046) | easy | 2026-12-04 | [solution](problems/1046-zero-initialized-rmsnorm-with-1-w-scaling) |
