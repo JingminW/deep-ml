@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:02:09.395Z",
+  "generated_at": "2026-12-19T08:53:55.156Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1443,6 +1443,19 @@
       "last_pushed_at": "2026-12-18T04:02:08.733Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1383": {
+      "kind": "problem",
+      "id": "1383",
+      "title": "Bahdanau Additive Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1383",
+      "path": "problems/1383-bahdanau-additive-attention",
+      "first_solved_at": "2026-12-19T08:53:54.452Z",
+      "last_pushed_at": "2026-12-19T08:53:54.452Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
