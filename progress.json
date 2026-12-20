@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:53:55.156Z",
+  "generated_at": "2026-12-20T04:02:02.643Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1456,6 +1456,19 @@
       "last_pushed_at": "2026-12-19T08:53:54.452Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:511": {
+      "kind": "problem",
+      "id": "511",
+      "title": "Greedy Policy Improvement",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/511",
+      "path": "problems/0511-greedy-policy-improvement",
+      "first_solved_at": "2026-12-20T04:02:01.315Z",
+      "last_pushed_at": "2026-12-20T04:02:01.315Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
