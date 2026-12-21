@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:02:02.643Z",
+  "generated_at": "2026-12-21T10:02:28.891Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1469,6 +1469,19 @@
       "last_pushed_at": "2026-12-20T04:02:01.315Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:518": {
+      "kind": "problem",
+      "id": "518",
+      "title": "Cliff Walking: Sarsa vs Q-Learning",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/518",
+      "path": "problems/0518-cliff-walking-sarsa-vs-q-learning",
+      "first_solved_at": "2026-12-21T10:02:24.899Z",
+      "last_pushed_at": "2026-12-21T10:02:24.899Z",
+      "language": "python",
+      "lines": 117
     }
   }
 }
