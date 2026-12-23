@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:17:55.002Z",
+  "generated_at": "2026-12-23T15:22:16.743Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1495,6 +1495,19 @@
       "last_pushed_at": "2026-12-22T17:17:53.083Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:509": {
+      "kind": "problem",
+      "id": "509",
+      "title": "Optimistic Initialization for Exploration",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/509",
+      "path": "problems/0509-optimistic-initialization-for-exploration",
+      "first_solved_at": "2026-12-23T15:22:15.491Z",
+      "last_pushed_at": "2026-12-23T15:22:15.491Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
