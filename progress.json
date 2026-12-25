@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:55:41.839Z",
+  "generated_at": "2026-12-25T14:56:41.432Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1545,6 +1545,19 @@
       "path": "problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting",
       "first_solved_at": "2026-12-25T14:55:40.433Z",
       "last_pushed_at": "2026-12-25T14:55:40.433Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:883": {
+      "kind": "problem",
+      "id": "883",
+      "title": "Implement a Linear Layer Forward Pass with Matrix Multiplication",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/883",
+      "path": "problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication",
+      "first_solved_at": "2026-12-25T14:56:40.089Z",
+      "last_pushed_at": "2026-12-25T14:56:40.089Z",
       "language": "python",
       "lines": 5
     }
