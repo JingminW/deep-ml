@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**118** solved · 118 problems · 0 labs · 0 math · 0 intuition
+**119** solved · 119 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Adamax Optimizer](https://www.deep-ml.com/problems/148) | easy | 2026-10-15 | [solution](problems/0148-adamax-optimizer) |
+| [Add a Bias Vector to a Batch via Broadcasting](https://www.deep-ml.com/problems/882) | easy | 2026-12-25 | [solution](problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting) |
 | [Apply Dropout to Attention Weights](https://www.deep-ml.com/problems/956) | easy | 2026-12-04 | [solution](problems/0956-apply-dropout-to-attention-weights) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-11-06 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [BatchNorm1d Forward with Bessel's Correction](https://www.deep-ml.com/problems/1003) | easy | 2026-11-30 | [solution](problems/1003-batchnorm1d-forward-with-bessel-s-correction) |
