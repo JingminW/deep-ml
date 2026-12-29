@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**123** solved · 123 problems · 0 labs · 0 math · 0 intuition
+**124** solved · 124 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -68,6 +68,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-06 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Rejection Sampling Best-of-K Selection](https://www.deep-ml.com/problems/768) | easy | 2026-11-13 | [solution](problems/0768-rejection-sampling-best-of-k-selection) |
 | [Reparameterization Trick and the VAE Prior KL](https://www.deep-ml.com/problems/1384) | easy | 2026-11-27 | [solution](problems/1384-reparameterization-trick-and-the-vae-prior-kl) |
+| [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/881) | easy | 2026-12-29 | [solution](problems/0881-reshape-and-transpose-a-tensor) |
 | [Scale Attention Scores by sqrt(d_k)](https://www.deep-ml.com/problems/963) | easy | 2026-11-20 | [solution](problems/0963-scale-attention-scores-by-sqrt-d-k) |
 | [Scaled Token Embedding Lookup](https://www.deep-ml.com/problems/1052) | easy | 2026-11-25 | [solution](problems/1052-scaled-token-embedding-lookup) |
 | [Smooth L1 Loss with a Beta Parameter](https://www.deep-ml.com/problems/1372) | easy | 2026-12-05 | [solution](problems/1372-smooth-l1-loss-with-a-beta-parameter) |
