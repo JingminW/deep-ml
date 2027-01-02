@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:43:24.299Z",
+  "generated_at": "2027-01-02T16:20:59.927Z",
   "items": {
     "problem:54": {
       "kind": "problem",
@@ -1651,6 +1651,19 @@
       "last_pushed_at": "2027-01-01T17:43:23.318Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:257": {
+      "kind": "problem",
+      "id": "257",
+      "title": "Compute Temporal Difference Error",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/257",
+      "path": "problems/0257-compute-temporal-difference-error",
+      "first_solved_at": "2027-01-02T16:20:58.527Z",
+      "last_pushed_at": "2027-01-02T16:20:58.527Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }

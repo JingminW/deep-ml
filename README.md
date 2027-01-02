@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**127** solved · 127 problems · 0 labs · 0 math · 0 intuition
+**128** solved · 128 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate the Discounted Return for a Given Trajectory](https://www.deep-ml.com/problems/167) | easy | 2026-12-11 | [solution](problems/0167-calculate-the-discounted-return-for-a-given-trajectory) |
 | [Checkpoint Averaging (Polyak Averaging)](https://www.deep-ml.com/problems/770) | easy | 2026-11-27 | [solution](problems/0770-checkpoint-averaging-polyak-averaging) |
 | [Compute Discounted Return](https://www.deep-ml.com/problems/165) | easy | 2026-12-10 | [solution](problems/0165-compute-discounted-return) |
+| [Compute Temporal Difference Error](https://www.deep-ml.com/problems/257) | easy | 2027-01-02 | [solution](problems/0257-compute-temporal-difference-error) |
 | [Count Parameters of a Sequential Model](https://www.deep-ml.com/problems/1218) | easy | 2026-12-31 | [solution](problems/1218-count-parameters-of-a-sequential-model) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-12-30 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-11-23 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
